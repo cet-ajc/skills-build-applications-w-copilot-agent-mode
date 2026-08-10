@@ -1,0 +1,25 @@
+.app-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.app-shell .nav-link {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.app-shell .nav-link:hover {
+  color: var(--bs-primary) !important;
+}
+
+.app-shell .nav-link.active:hover {
+  color: #fff !important;
+}
+
+.hero-card {
+  background:
+    radial-gradient(circle at top right, rgba(13, 110, 253, 0.12), transparent 30%),
+    linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
